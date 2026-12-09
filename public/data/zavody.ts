@@ -812,14 +812,14 @@ const zavody: Competition[] = [
         date: '5.12.2026',
         type: CompetitionType.spolecky,
         club: 'Praha',
-        
+        results: 'MČR SS 2026 - výsledky.pdf',
     },
     {
         name: 'Mistrovství České republiky dvojic a trojic',
         date: '6.12.2026',
         type: CompetitionType.spolecky,
         club: 'Praha',
-        
+        results: 'MČR DT 2026 - výsledky.pdf',
     },
 ]
 
