@@ -756,7 +756,7 @@ const zavody: Competition[] = [
         date: '10.10.2026',
         type: CompetitionType.spolecky,
         club: 'SK MG Veselí nad Moravou',
-        
+        results: 'ESG Cup I-2026 - výsledky.pdf',
     },
     {
         name: 'O Hradeckou stuhu',
