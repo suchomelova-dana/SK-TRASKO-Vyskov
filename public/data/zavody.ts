@@ -751,6 +751,75 @@ const zavody: Competition[] = [
         type: CompetitionType.jednotlivci,
         club: 'SK TRASKO Vyškov',
     },
+    {
+        name: 'Veselský pohár',
+        date: '10.10.2026',
+        type: CompetitionType.spolecky,
+        club: 'SK MG Veselí nad Moravou',
+        
+    },
+    {
+        name: 'O Hradeckou stuhu',
+        date: '18.10.2026',
+        type: CompetitionType.spolecky,
+        club: 'SK MG Ajur Hrades Králové',
+        
+    },
+    {
+        name: 'SOUTH MORAVIA CUP - Měnín',
+        date: '18.10.2026',
+        type: CompetitionType.spolecky,
+        club: 'SKP MG Brno',
+    },
+    {
+        name: 'Pohár královny Elišky',
+        date: '24.10.2026',
+        type: CompetitionType.spolecky,
+        club: 'TJ Slavia Hradec Králové',
+        
+    },
+    {
+        name: 'TRASKO CUP',
+        date: '31.10.2026',
+        type: CompetitionType.spolecky,
+        club: 'SK TRASKO Vyškov',
+        
+    },
+    {
+        name: 'Přebor Jihomoravské soutěžní oblasti ve společných skladbách linie A, dvojic a trojic - TJ Tesla Brno',
+        date: '7.11.2026',
+        type: CompetitionType.spolecky,
+        club: 'JSOMG',
+        
+    },
+    {
+        name: 'Creative Caps Cup',
+        date: '15.11.2025',
+        type: CompetitionType.spolecky,
+        club: 'TJ Spartak Přerov',
+        
+    },
+    {
+        name: 'Žďárská popelka',
+        date: '21.11.2025',
+        type: CompetitionType.spolecky,
+        club: 'Žďár nad Sázavou',
+        
+    },
+    {
+        name: 'Mistrovství České republiky společných skladeb linie A',
+        date: '5.12.2026',
+        type: CompetitionType.spolecky,
+        club: 'Praha',
+        
+    },
+    {
+        name: 'Mistrovství České republiky dvojic a trojic',
+        date: '6.12.2026',
+        type: CompetitionType.spolecky,
+        club: 'Praha',
+        
+    },
 ]
 
 export default zavody
