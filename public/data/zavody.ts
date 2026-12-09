@@ -756,7 +756,7 @@ const zavody: Competition[] = [
         date: '10.10.2026',
         type: CompetitionType.spolecky,
         club: 'SK MG Veselí nad Moravou',
-        results: 'ESG Cup I-2026 - výsledky.pdf',
+        results: 'Veselský pohár 2026 - výsledky.pdf',
     },
     {
         name: 'O Hradeckou stuhu',
@@ -770,34 +770,35 @@ const zavody: Competition[] = [
         date: '18.10.2026',
         type: CompetitionType.spolecky,
         club: 'SKP MG Brno',
+        results: 'South Moravia Cup 2026 - výsledky.pdf',
     },
     {
         name: 'Pohár královny Elišky',
         date: '24.10.2026',
         type: CompetitionType.spolecky,
         club: 'TJ Slavia Hradec Králové',
-        
+        results: 'Pohár královny Elišky 2026 - výsledková listina celková.pdf',
     },
     {
         name: 'TRASKO CUP',
         date: '31.10.2026',
         type: CompetitionType.spolecky,
         club: 'SK TRASKO Vyškov',
-        
+        results: 'TRASKO Cup 2026 - výsledky.pdf',
     },
     {
         name: 'Přebor Jihomoravské soutěžní oblasti ve společných skladbách linie A, dvojic a trojic - TJ Tesla Brno',
         date: '7.11.2026',
         type: CompetitionType.spolecky,
         club: 'JSOMG',
-        
+        results: 'Oblastní přebor SS 2026 - výsledky.pdf',
     },
     {
         name: 'Creative Caps Cup',
         date: '15.11.2025',
         type: CompetitionType.spolecky,
         club: 'TJ Spartak Přerov',
-        
+        results: 'Creative Caps Cup 2026 - výsledky.pdf',
     },
     {
         name: 'Žďárská popelka',
