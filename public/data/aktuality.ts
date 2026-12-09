@@ -2,7 +2,7 @@ import {Aktualita} from "../../src/interfaces/interfaces";
 
 const aktuality : Aktualita[] = [
         {
-                title: 'Máme Mistryně České republiky - trojice Samuraj - Alžběta Hlobilová, Iveta Šmakalová, Laura Vejrostová zvítězila na Mistrovství České republiky v kategorii juniorek.',
+                title: 'Máme Mistryně České republiky - trojice Samuraj (Alžběta Hlobilová, Iveta Šmakalová, Laura Vejrostová) zvítězila na Mistrovství České republiky v kategorii juniorek.',
                 PDFtitle: '',
                 PDF: ''
         },
