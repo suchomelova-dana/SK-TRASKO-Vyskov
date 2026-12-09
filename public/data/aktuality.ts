@@ -2,7 +2,12 @@ import {Aktualita} from "../../src/interfaces/interfaces";
 
 const aktuality : Aktualita[] = [
         {
-                title: 'Zveme malá šikovná děvčátka vyzkoušet si trénink moderní gymnastiky.',
+                title: 'Máme Mistryně České republiky - trojice Samuraj - Alžběta Hlobilová, Iveta Šmakalová, Laura Vejrostová zvítězila na Mistrovství České republiky v kategorii juniorek.',
+                PDFtitle: '',
+                PDF: ''
+        },
+        {
+                title: 'Zveme všechny příznivce moderní gymnastiky na tradiční Vánoční besídku.',
                 PDFtitle: '',
                 PDF: ''
         },
@@ -16,6 +21,6 @@ const aktuality : Aktualita[] = [
        
 ]
 
-export const aktualityImage  = "talentovky leták 2026.jpg";         // jmeno souboru i s příponou, který vložíš do /obrazky/akuality
+export const aktualityImage  = "pozvánka besídka 2026.png";         // jmeno souboru i s příponou, který vložíš do /obrazky/akuality
 
 export default aktuality
